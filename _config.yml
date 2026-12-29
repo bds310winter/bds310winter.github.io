@@ -9,3 +9,7 @@ plugins:
   - jekyll-include-cache
 
 search: true
+search_full_content: true
+
+lunr:
+  search_within_pages: true
