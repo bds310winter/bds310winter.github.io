@@ -4,6 +4,7 @@ title: "Course Schedule"
 permalink: /schedule/
 author_profile: false
 classes: wide course-schedule
+search: true
 ---
 
 | Week | Topic | Reading | Homework |
