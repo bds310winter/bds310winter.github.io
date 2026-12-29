@@ -3,6 +3,7 @@ layout: single
 title: "Foundations in Biological Data Sciences"
 author_profile: false
 classes: wide
+search: true
 ---
 
 Welcome to Foundations in Biological Data Sciences!
