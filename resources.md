@@ -4,6 +4,7 @@ title: "Resources"
 permalink: /resources/
 author_profile: false
 classes: wide
+search: true
 ---
 
 ## Course Platforms
