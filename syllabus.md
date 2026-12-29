@@ -4,6 +4,7 @@ title: "Syllabus"
 permalink: /syllabus/
 author_profile: false
 classes: wide
+search: true
 ---
 
 BDS 310 – Foundations of Biological Data Sciences
