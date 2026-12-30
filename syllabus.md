@@ -26,8 +26,8 @@ Sophia Kamsha ([kamshas@oregonstate.edu](mailto:kamshas@oregonstate.edu))
 -	Class meetings: Monday/Wednesday 8:30-10 am, Cordley 2602
 -	Recitation: Monday 10-11:50 am, Cordley 2602
 -	Additional help hours: Wednesday 6-7:15 pm via Zoom, or by appointment
--	Course Website: github page link
--	Canvas site: canvas site link
+-	Course Website: <https://canvas.oregonstate.edu/courses/2080582>
+-	Canvas site: <https://bds310winter.github.io/>
 
 ## Course Description
 
