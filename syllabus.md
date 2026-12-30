@@ -46,7 +46,7 @@ At the completion of this course, students will be able to:
 -	Navigate and use UNIX shell
 -	Solve problems in groups via active collaboration
 
-Topics (see Weekly Schedule)
+Topics (see Course Schedule)
 -	UNIX shell navigation
 -	Using Python on the Jupyter Notebook
 -	Data visualization in Python
