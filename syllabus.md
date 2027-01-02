@@ -9,7 +9,7 @@ search: true
 
 BDS 310 – Foundations of Biological Data Sciences
 
-Winter 2027 (3 credits)
+Winter 2027 (4 credits)
 
 Oregon State University
 
